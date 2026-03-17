@@ -1,0 +1,4 @@
+Onboarding süreci üç adımdan oluşur.
+İlk olarak kullanıcı hesabı oluşturulur.
+Daha sonra kullanıcıya eğitim dokümanları verilir.
+Son aşamada örnek bir görev tamamlaması beklenir.
